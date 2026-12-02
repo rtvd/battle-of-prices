@@ -60,6 +60,10 @@ If visualised, the output may look like this:
 
 ![2D surface of taker PnL vs two parameters](./docs/surface.png)
 
+If you are curious, in the plot above the maker's price is identical to the taker's price apart from being artificially
+slowed down by 50 milliseconds sharp. This simulates a failure of a fast long-distance line where there is no readily
+available good alternative.
+
 Hint: in python, [plotly](https://plotly.com/) is a pretty good choice for visualisation.
 
 ## Afterword
